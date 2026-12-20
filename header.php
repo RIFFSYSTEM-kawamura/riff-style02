@@ -184,7 +184,7 @@
                 array('@type' => 'Offer', 'itemOffered' => array('@type' => 'Service', 'name' => 'LP制作（ランディングページ制作）', 'url' => $riff_home . '/web_service/',    'description' => '板橋区・東京の中小企業向けLP制作。コンバージョン率を高める構成で、集客から問い合わせまでを最適化します。')),
                 array('@type' => 'Offer', 'itemOffered' => array('@type' => 'Service', 'name' => 'コーポレートサイト制作',     'url' => $riff_home . '/web_service/',    'description' => '企業ブランドの信頼性を高めるコーポレートサイトの制作。採用・広報など様々な目的に対応します。')),
                 array('@type' => 'Offer', 'itemOffered' => array('@type' => 'Service', 'name' => '建築業・工務店のホームページ制作', 'url' => $riff_home . '/web_service/', 'description' => '工務店・建設業・一人親方向けのホームページ制作。施工実績の見せ方や元請け・施主からの問い合わせ獲得に強い構成で制作します。')),
-                array('@type' => 'Offer', 'itemOffered' => array('@type' => 'Service', 'name' => '業務効率化システム開発',     'url' => $riff_home . '/efficiency/',     'description' => '中小企業向けの業務システム開発。見積書・請求書・報告書作成などExcel業務の自動化で、コスト削減と生産性向上を実現します。')),
+                array('@type' => 'Offer', 'itemOffered' => array('@type' => 'Service', 'name' => '業務効率化システム開発',     'url' => $riff_home . '/efficiency/',     'description' => '東京都板橋区を拠点に、中小企業・個人事業主向けの業務システム開発。見積書・請求書・報告書作成などExcel業務の自動化を、要件が決まっていない段階から無料で相談できます。東京23区・神奈川県・千葉県は対面、全国オンライン対応。')),
                 array('@type' => 'Offer', 'itemOffered' => array('@type' => 'Service', 'name' => 'kintone導入・カスタマイズ開発', 'url' => $riff_home . '/system_service/', 'description' => 'kintoneの導入支援・アプリ開発・データ移行・操作研修まで対応。東京都板橋区から全国オンラインでサポートします。')),
             ),
         ),
